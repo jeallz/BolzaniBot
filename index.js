@@ -135,7 +135,11 @@ client.on('interactionCreate', async (interaction) => {
 
 const statusMessages = [
     "discord.gg/reace",
-    "https://jeallz.space/",
+    "Abra tickets no canal de atendimentos",
+    "A Melhor Comunidade do Discord",
+    "jeallz.space",
+    "nxtbots.com.br",
+    "38 fura mas não mata malandro"
 ];
 
 let currentIndex = 0;

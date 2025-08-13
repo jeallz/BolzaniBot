@@ -40,12 +40,12 @@ module.exports = {
         .setCustomId('recrutar_iniciar')
         .setLabel('Recrutamento')
         .setEmoji(`<a:emoji_15:1397045319610531964>`)
-        .setStyle(ButtonStyle.Success),
+        .setStyle(ButtonStyle.Secondary),
       new ButtonBuilder()
         .setCustomId('migrar_iniciar')
         .setLabel('Migração')
         .setEmoji(`<a:emoji_415:1397045744443326546>`)
-        .setStyle(ButtonStyle.Success)
+        .setStyle(ButtonStyle.Secondary)
     );
 
     try {
